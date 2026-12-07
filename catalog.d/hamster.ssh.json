@@ -1,0 +1,16 @@
+{
+    "id":  "hamster.ssh",
+    "shortName":  "ssh",
+    "sourceRepo":  "hamster-plugin-ssh",
+    "displayName":  "Hamster ssh",
+    "kind":  "native-driver",
+    "channel":  "stable",
+    "bundledByDefault":  true,
+    "releaseTag":  "plugin-ssh-v1.0.0",
+    "version":  "1.0.0",
+    "asset":  "hamster.ssh-1.0.0.tar.gz",
+    "apiVersion":  1,
+    "minDesktopVersion":  "0.1.0",
+    "sha256":  "d16996dfcbd03422be99cad4b2025ba09616fff58dbaa1597cf5a4f094fe958f",
+    "publishedAt":  "2026-12-07T05:44:36.000Z"
+}

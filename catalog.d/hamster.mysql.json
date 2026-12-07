@@ -1,0 +1,16 @@
+{
+    "id":  "hamster.mysql",
+    "shortName":  "mysql",
+    "sourceRepo":  "hamster-plugin-mysql",
+    "displayName":  "Hamster mysql",
+    "kind":  "native-driver",
+    "channel":  "stable",
+    "bundledByDefault":  true,
+    "releaseTag":  "plugin-mysql-v1.0.0",
+    "version":  "1.0.0",
+    "asset":  "hamster.mysql-1.0.0.tar.gz",
+    "apiVersion":  1,
+    "minDesktopVersion":  "0.1.0",
+    "sha256":  "2e4c6e27b7a0bc0c21da30ef0752b8258cebadb78ba25e6eb8d85be27339a7f1",
+    "publishedAt":  "2026-12-07T05:39:05.000Z"
+}

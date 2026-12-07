@@ -1,5 +1,6 @@
-# Hamster Releases
+﻿# hamster-releases
 
-本仓库为 **Hamster 桌面版公开发布仓**（无源码），供用户下载安装包与客户端自动更新。
+Desktop installers (`desktop-v*`) and official plugin tarballs (`plugin-{short}-v*`).
 
-VS Code 扩展将使用独立发布仓，不在此仓库发布。
+- Runtime index: [`catalog.json`](./catalog.json) (synthesized from [`catalog.d/`](./catalog.d/))
+- Spec: see hamster repo `docs/PLUGIN_DISTRIBUTION.md`

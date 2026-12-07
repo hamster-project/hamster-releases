@@ -1,0 +1,16 @@
+{
+    "id":  "hamster.redis",
+    "shortName":  "redis",
+    "sourceRepo":  "hamster-plugin-redis",
+    "displayName":  "Hamster redis",
+    "kind":  "native-driver",
+    "channel":  "stable",
+    "bundledByDefault":  true,
+    "releaseTag":  "plugin-redis-v1.0.0",
+    "version":  "1.0.0",
+    "asset":  "hamster.redis-1.0.0.tar.gz",
+    "apiVersion":  1,
+    "minDesktopVersion":  "0.1.0",
+    "sha256":  "f3315238de8004ab29814907a456b6ef55d0ff0b4aab91a5ebf428925e517a45",
+    "publishedAt":  "2026-12-07T05:41:50.000Z"
+}
